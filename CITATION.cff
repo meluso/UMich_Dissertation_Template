@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this template for your dissertation or thesis, please cite it using the information below."
+type: software
+title: "University of Michigan Dissertation Template (Unofficial)"
+abstract: "An unofficial LaTeX template for dissertations and theses that follows the formatting requirements of the University of Michigan's Rackham Graduate School."
+authors:
+  - family-names: "Meluso"
+    given-names: "John"
+    orcid: "https://orcid.org/0000-0001-8200-8150"
+repository-code: "https://github.com/meluso/UMich_Dissertation_Template"
+license: CC0-1.0
+keywords:
+  - LaTeX
+  - dissertation
+  - thesis
+  - template
+  - University of Michigan
+  - Rackham Graduate School
