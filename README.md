@@ -24,7 +24,7 @@ The `meluso_umich_template` entry comes with the template in `references.bib`. I
 ```bibtex
 @misc{meluso_umich_template,
   title={{University of Michigan Dissertation Template (Unofficial)}},
-  url={https://github.com/meluso/UMich_Dissertation_Template},
+  url={https://doi.org/10.5281/zenodo.24850920},
   author={Meluso, John},
   year={2026}
 }

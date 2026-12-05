@@ -8,6 +8,8 @@ authors:
     given-names: "John"
     orcid: "https://orcid.org/0000-0001-8200-8150"
 repository-code: "https://github.com/meluso/UMich_Dissertation_Template"
+doi: 10.5281/zenodo.24850920
+date-released: "2026-12-05"
 license: CC0-1.0
 keywords:
   - LaTeX
